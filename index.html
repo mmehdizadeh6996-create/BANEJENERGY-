@@ -238,6 +238,11 @@
   .card h3{font-size:18px; color:var(--paper-050); margin-bottom:8px;}
   .card p{font-size:14px; color:var(--steel-200); margin-bottom:16px;}
 
+  /* ---------- sub-section heading (Piping) ---------- */
+  .sub-head{max-width:640px; margin:72px 0 30px; padding-top:44px; border-top:1px solid rgba(255,255,255,0.1); position:relative; z-index:1;}
+  .sub-head h3{font-size:clamp(22px, 2.5vw, 28px); color:var(--paper-050);}
+  .sub-head p{margin-top:10px; color:var(--steel-200); font-size:15px;}
+
   /* ---------- why ---------- */
   .why-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:32px;}
   .why-item{padding-top:22px; border-top:1px solid rgba(255,255,255,0.1);}
@@ -378,7 +383,7 @@
           <a href="#petrochemicals" class="btn btn-outline">View Petrochemical Products</a>
         </div>
         <div class="hero-meta">
-          <div><strong>7</strong><span>Core Product Lines</span></div>
+          <div><strong>8</strong><span>Core Product Lines</span></div>
           <div><strong>2</strong><span>Business Divisions</span></div>
           <div><strong>Global</strong><span>Sourcing &amp; Logistics</span></div>
         </div>
@@ -428,6 +433,37 @@
           <h3>Generators — Gas &amp; Diesel</h3>
           <p>Standby and prime-power generator sets for continuous supply and backup power, available as single-fuel or dual-fuel systems.</p>
           <div class="mono-tag">GAS · DIESEL · DUAL-FUEL</div>
+        </div>
+      </div>
+      <div class="sub-head" id="piping">
+        <div class="eyebrow">Piping Systems</div>
+        <h3>Piping</h3>
+        <p>Pipe, valves, and fittings for process, utility, and power-plant systems, supplied to project specification.</p>
+      </div>
+      <div class="cards-3">
+        <div class="card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="8.5" width="20" height="7" rx="1"/><path d="M6.5 8.5v7M17.5 8.5v7"/></svg>
+          </div>
+          <h3>Pipe</h3>
+          <p>Seamless and welded pipe in carbon steel, alloy, and stainless steel for process, utility, and pipeline applications.</p>
+          <div class="mono-tag">SEAMLESS · WELDED · CARBON · STAINLESS</div>
+        </div>
+        <div class="card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 14h5M17 14h5"/><path d="M7 10v8l5-4-5-4zM17 10v8l-5-4 5-4z"/><path d="M12 14V5M9 5h6"/></svg>
+          </div>
+          <h3>Valve</h3>
+          <p>Isolation, regulation, and non-return valves for oil, gas, and power systems, in a range of sizes and pressure classes.</p>
+          <div class="mono-tag">GATE · GLOBE · BALL · CHECK · BUTTERFLY</div>
+        </div>
+        <div class="card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 3v10a8 8 0 0 0 8 8h9"/><path d="M11 3v7a3 3 0 0 0 3 3h7"/><path d="M3 3h9M21 13v8"/></svg>
+          </div>
+          <h3>Fitting</h3>
+          <p>Elbows, tees, reducers, caps, and flanges in butt-weld, socket-weld, and threaded configurations.</p>
+          <div class="mono-tag">ELBOW · TEE · REDUCER · FLANGE</div>
         </div>
       </div>
     </div>
@@ -569,6 +605,7 @@
                   <option>Sulfur</option>
                   <option>Naphtha</option>
                   <option>LPG</option>
+                  <option>Piping (Pipe, Valve, Fitting)</option>
                   <option>Other</option>
                 </select>
               </div>
@@ -608,6 +645,7 @@
         <a href="#equipment">Solar Panels</a>
         <a href="#equipment">Gas Turbines</a>
         <a href="#equipment">Generators</a>
+        <a href="#piping">Piping</a>
       </div>
       <div class="footer-col">
         <h4>Petrochemicals</h4>
