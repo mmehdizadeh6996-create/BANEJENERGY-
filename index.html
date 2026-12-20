@@ -275,6 +275,12 @@
   .contact-line{display:flex; gap:12px; margin-bottom:16px; font-size:14px; color:var(--steel-200);}
   .contact-line strong{color:var(--paper-050); font-weight:600; min-width:88px; display:inline-block; font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.05em; text-transform:uppercase;}
 
+  .offices{margin-top:24px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.1);}
+  .office + .office{margin-top:16px;}
+  .office strong{display:flex; align-items:center; gap:9px; color:var(--paper-050); font-family:var(--font-mono); font-size:11.5px; font-weight:600; letter-spacing:0.05em; text-transform:uppercase;}
+  .office strong::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--orange-500); flex:none;}
+  .office span{display:block; margin-top:4px; padding-left:15px; font-size:14px; color:var(--steel-200);}
+
   form{display:grid; gap:14px;}
   .form-row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
   label{font-size:12.5px; color:var(--steel-400); margin-bottom:6px; display:block; font-family:var(--font-mono); letter-spacing:0.04em;}
@@ -577,7 +583,11 @@
             <h2>Request a quote or product specification</h2>
             <p>Tell us what you're sourcing and we'll route your inquiry to the right desk — equipment or petrochemical.</p>
             <div class="contact-line"><strong>Email</strong> <span>info@banejenergy.com</span></div>
-            <div class="contact-line"><strong>Location</strong> <span>Dubai, Business Bay, Timani Art</span></div>
+            <div class="offices">
+              <div class="office"><strong>Dubai Office</strong><span>Dubai, Business Bay, Timani Art</span></div>
+              <div class="office"><strong>Tehran Office</strong><span>Tehran, Yousef Abad, corner of 40th St.</span></div>
+              <div class="office"><strong>Oman Office</strong><span>Muscat, Sultanate of Oman</span></div>
+            </div>
           </div>
           <form id="inquiryForm">
             <div class="form-row">
